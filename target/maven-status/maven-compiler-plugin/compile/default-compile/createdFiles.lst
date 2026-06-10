@@ -1,0 +1,7 @@
+com\productmanagement\service\ProductService.class
+com\productmanagement\controller\ProductController.class
+com\productmanagement\ProductManagementApplication.class
+com\productmanagement\repository\ProductRepository.class
+com\productmanagement\exception\GlobalExceptionHandler.class
+com\productmanagement\exception\ResourceNotFoundException.class
+com\productmanagement\model\Product.class
